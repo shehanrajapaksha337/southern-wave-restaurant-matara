@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Southern Wave Restaurant | Luxury Coastal Seafood Dining in Matara, Sri Lanka</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-container": "#95f1ff",
+            "surface-container-high": "#ede7de",
+            "on-tertiary-container": "#ab894e",
+            "background": "#fff9ef",
+            "inverse-surface": "#32302a",
+            "secondary-fixed-dim": "#79d4e2",
+            "on-tertiary-fixed-variant": "#5c420d",
+            "on-secondary-fixed-variant": "#004f57",
+            "surface-container-lowest": "#ffffff",
+            "outline": "#72787c",
+            "on-primary": "#ffffff",
+            "secondary": "#006874",
+            "primary-fixed-dim": "#accbde",
+            "on-secondary-container": "#006f7b",
+            "on-surface-variant": "#42474b",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#95f1ff",
+            "outline-variant": "#c2c7cc",
+            "surface-container-low": "#f9f3ea",
+            "on-background": "#1d1b16",
+            "surface": "#fff9ef",
+            "on-tertiary-fixed": "#271900",
+            "on-error-container": "#93000a",
+            "surface-container": "#f3ede4",
+            "surface-dim": "#dfd9d1",
+            "inverse-on-surface": "#f6f0e7",
+            "tertiary-fixed": "#ffdea9",
+            "primary-container": "#082b3a",
+            "surface-variant": "#e7e2d9",
+            "tertiary-fixed-dim": "#e7c180",
+            "surface-bright": "#fff9ef",
+            "tertiary": "#1c1100",
+            "on-secondary-fixed": "#001f24",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#001e2c",
+            "on-secondary": "#ffffff",
+            "on-primary-container": "#7493a5",
+            "primary": "#001520",
+            "error-container": "#ffdad6",
+            "surface-container-highest": "#e7e2d9",
+            "on-surface": "#1d1b16",
+            "tertiary-container": "#372400",
+            "primary-fixed": "#c7e7fb",
+            "on-primary-fixed-variant": "#2c4a5a",
+            "inverse-primary": "#accbde",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#446273"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "2rem",
+            "space-xs": "0.25rem",
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "margin": "2rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "headline-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"],
+            "body-lg": ["Inter"],
+            "body-md": ["Inter"],
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Inter"],
+            "body-sm": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .ocean-shadow {
+      box-shadow: 0 12px 32px -4px rgba(8, 43, 58, 0.08);
+    }
+    @keyframes waveFloat {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(-16px); }
+    }
+    .animate-wave {
+      animation: waveFloat 8s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- 1. Sticky Navigation Header -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest/90 dark:bg-primary-container/95 backdrop-blur-md shadow-md dark:shadow-none transition-all duration-300" id="top-nav">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-4 md:px-8 py-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3 group" href="#home">
+<span class="w-10 h-10 rounded-full bg-primary-container text-tertiary-fixed-dim flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+<span class="material-symbols-outlined" data-icon="waves">waves</span>
+</span>
+<span class="font-headline-md text-headline-md text-primary-container dark:text-on-primary tracking-tight font-bold">Southern Wave Restaurant</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav aria-label="Main Navigation" class="hidden lg:flex items-center gap-7">
+<a class="font-label-lg text-label-lg text-secondary dark:text-tertiary-fixed-dim font-semibold border-b-2 border-secondary dark:border-tertiary-fixed-dim pb-1 transition-colors duration-300" href="#home">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-primary-container font-medium hover:text-secondary dark:hover:text-tertiary-fixed-dim transition-colors duration-300" href="#about">About Us</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-primary-container font-medium hover:text-secondary dark:hover:text-tertiary-fixed-dim transition-colors duration-300" href="#menu">Our Menu</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-primary-container font-medium hover:text-secondary dark:hover:text-tertiary-fixed-dim transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-primary-container font-medium hover:text-secondary dark:hover:text-tertiary-fixed-dim transition-colors duration-300" href="#reviews">Reviews</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-primary-container font-medium hover:text-secondary dark:hover:text-tertiary-fixed-dim transition-colors duration-300" href="#contact">Contact</a>
+</nav>
+<!-- Right Actions: Language Toggle & Reserve CTA -->
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center bg-surface-container-low rounded-full px-3 py-1.5 gap-2">
+<button class="font-label-sm text-label-sm text-primary-container font-semibold" id="lang-en" type="button">EN</button>
+<span class="text-outline-variant">|</span>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" id="lang-si" type="button">සිංහල</button>
+</div>
+<a class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary hover:-translate-y-0.5 transition-all duration-300 active:scale-95" href="#reserve">
+          Reserve a Table
+        </a>
+<!-- Mobile Menu Button -->
+<button aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-primary-container hover:bg-surface-container transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Drawer -->
+<div class="hidden lg:hidden bg-surface-container-lowest px-6 pb-6 pt-2 shadow-lg" id="mobile-menu">
+<div class="flex flex-col gap-4">
+<a class="font-label-lg text-label-lg text-secondary font-semibold py-1" href="#home">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#about">About Us</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#menu">Our Menu</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#gallery">Gallery</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#reviews">Reviews</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#contact">Contact</a>
+<a class="mt-2 inline-flex items-center justify-center px-5 py-3 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg" href="#reserve">Reserve a Table</a>
+</div>
+</div>
+</header>
+<!-- 2. Cinematic Full-Width Hero Section -->
+<section class="relative min-h-[901px] flex items-center overflow-hidden bg-primary-container" id="home">
+<img alt="Southern Wave Restaurant coastal seafood dining" class="absolute inset-0 w-full h-full object-cover opacity-55" data-alt="A wide editorial photograph of an upscale coastal seafood dining table overlooking the Indian Ocean in Matara, Sri Lanka at golden hour. A beautifully plated grilled jumbo tiger prawn and Sri Lankan crab curry feast sits on warm sand-toned ceramicware, illuminated by soft amber sunset light and candlelight. Deep ocean navy water and gentle tropical palms frame the background in a serene, luxury fine-dining atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCobScY8nVspgJ2cTJ_-oaWwJA0Tytl-CJD0NQnoPvCItnnQo8cYoOimJjQTPYbJWGFvcHCkETAjRomVwmNV42gS8vpltNIAg4pRoJEpIQjYw6OdcPA964s3nNGaP6uruahbRe_xPs3Xk0iSpmId4BG7WfBip_urLndhj_SMcqDra3dd_mkct1y7lLGLqNSFEFhAsio2pgkCbUZrOG6NXoKcfedTIyPtzQ10drB75MM"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container/95 via-primary-container/75 to-primary-container/30"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 md:px-8 py-24 w-full">
+<div class="max-w-2xl">
+<!-- Google Rating Badge -->
+<div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-surface-container-lowest/15 backdrop-blur-md text-on-primary mb-8 border border-tertiary-fixed-dim/30">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-base" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm tracking-wide">Google 4.8★ (203 Reviews) • Matara, Sri Lanka</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-primary mb-6">
+          Taste the Ocean. Experience the South.
+        </h1>
+<p class="font-body-lg text-body-lg text-on-primary/85 mb-10 max-w-xl">
+          Discover the flavours of Sri Lanka's southern coast at Southern Wave Restaurant, Matara.
+        </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-tertiary-fixed-dim text-primary font-label-lg text-label-lg hover:bg-tertiary-fixed hover:-translate-y-0.5 transition-all duration-300 active:scale-95" href="#menu">
+            Explore Our Menu
+            <span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-7 py-4 rounded-lg border border-on-primary/50 text-on-primary font-label-lg text-label-lg hover:bg-on-primary/10 transition-all duration-300" href="#reserve">
+            Reserve a Table
+          </a>
+</div>
+</div>
+</div>
+<!-- Subtle Animated Ocean-Wave SVG Transition -->
+<div class="absolute bottom-0 left-0 right-0 overflow-hidden leading-none pointer-events-none">
+<svg class="w-[108%] h-16 md:h-24 text-surface animate-wave" fill="none" preserveaspectratio="none" viewbox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,64 C240,120 480,10 720,64 C960,118 1200,20 1440,64 L1440,120 L0,120 Z" fill="currentColor"></path>
+</svg>
+</div>
+</section>
+<!-- 3. Restaurant Introduction ("A Taste of Sri Lanka's Southern Coast") -->
+<section class="py-20 md:py-28 bg-surface" id="about">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Image Column -->
+<div class="lg:col-span-6 relative">
+<div class="rounded-xl overflow-hidden ocean-shadow">
+<img alt="Southern Wave Restaurant interior" class="w-full h-[460px] object-cover hover:scale-105 transition-transform duration-700" data-alt="An inviting, sun-drenched coastal dining interior at Southern Wave Restaurant in Matara, Sri Lanka. Natural teak wood tables, woven rattan chairs, crisp white linen napkins, and warm brass accents sit beside open-air archways overlooking tropical greenery and the turquoise ocean. Soft natural daylight creates a calm, editorial luxury hospitality mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTUATVV1OgYGxplwDDtpYNUBikz6lGCVoG8Cw6uA6zeqvef21kx0oUvF8VO72QU8YNJWJe7HElcUSMoz_diFqUKeqvEekwaIFpCxrGNMaueq5HfY7V-IYnUXzksMX8q7pcBC3-I-xYp1q62eizpKVRo9qpyBjRrc3-qDakpzJuo0_qaebcdZCYAWUcmdAxLY2cOGm_Dob3VlT5h0oqQluGrMPwE3qOFn_2UdLyKGDx"/>
+</div>
+<div class="hidden sm:block absolute -bottom-6 -right-6 bg-primary-container text-on-primary p-6 rounded-xl ocean-shadow max-w-[240px]">
+<p class="font-headline-sm text-headline-sm text-tertiary-fixed-dim mb-1">Fresh Daily Catch</p>
+<p class="font-body-sm text-body-sm text-on-primary/80">Sourced every morning from Matara's local fishermen.</p>
+</div>
+</div>
+<!-- Story Copy Column -->
+<div class="lg:col-span-6">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-3">Our Heritage &amp; Craft</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-6">
+            A Taste of Sri Lanka's Southern Coast
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+            Nestled along Pubudu Mawatha in Matara, Southern Wave Restaurant celebrates the timeless culinary traditions of Sri Lanka's southern shoreline. Every dish is a tribute to the Indian Ocean—prepared with hand-selected spices, cold-pressed coconut milk, and the freshest morning catch.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+            Whether you are joining us for a sunlit family lunch or an intimate evening under the coastal breeze, our team welcomes you with genuine Sri Lankan warmth and unhurried, attentive hospitality.
+          </p>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-primary-container text-primary-container font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary transition-all duration-300" href="#reserve">
+            Discover Our Story
+            <span class="material-symbols-outlined text-lg" data-icon="east">east</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Featured Menu Section ("Fresh Flavours from the Ocean") -->
+<section class="py-20 md:py-28 bg-surface-container-low" id="menu">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-3">Curated Coastal Dining</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">
+          Fresh Flavours from the Ocean
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Explore our signature seafood specialities, authentic Sri Lankan curries, vibrant vegetarian plates, and tropical refreshments.
+        </p>
+</div>
+<!-- Interactive Category Filter Tabs -->
+<div aria-label="Menu Categories" class="flex flex-wrap justify-center gap-3 mb-12" role="tablist">
+<button class="menu-tab active px-5 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-300" data-filter="all" type="button">All</button>
+<button class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-all duration-300" data-filter="seafood" type="button">Seafood</button>
+<button class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-all duration-300" data-filter="srilankan" type="button">Sri Lankan</button>
+<button class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-all duration-300" data-filter="vegetarian" type="button">Vegetarian</button>
+<button class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-all duration-300" data-filter="beverages" type="button">Beverages</button>
+</div>
+<!-- Dish Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="menu-grid">
+<!-- Card 1 -->
+<article class="menu-card bg-surface-container-lowest rounded-xl overflow-hidden ocean-shadow flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1" data-category="seafood">
+<div>
+<div class="h-56 overflow-hidden">
+<img alt="Grilled Jumbo Tiger Prawns" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Close-up editorial food photography of Sri Lankan grilled jumbo tiger prawns glazed with garlic butter, lime, and crushed black pepper, served on a handmade warm-sand ceramic plate with fresh curry leaves. Soft natural coastal lighting, luxury restaurant presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxrpCdL6fpNy7fI57Shyp-1Z9Qserm5P2Uu1d3IksOD0InbVCqy6PLCHjy2nB_5kIOxM7w-Ccm8U05e7amb7D-iU9q4ZgB9PhVl25J658e0wHO8vdLoQN7mFgssFrjTTLk6QHjxgojTG3yCA-z5CDoIT0A8SEtX6CFpGcYB-ENdI2C6RG_WKKoI_goGeUeogPiAQT_opikFZq51ZASh-78TEFmoq_i_FdYv1Rnvn5C"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Seafood</span>
+<span class="font-label-lg text-label-lg text-on-tertiary-container">LKR [Price]</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Grilled Jumbo Tiger Prawns</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Char-grilled Indian Ocean prawns brushed with garlic-lime butter and roasted southern spices.</p>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="menu-card bg-surface-container-lowest rounded-xl overflow-hidden ocean-shadow flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1" data-category="seafood srilankan">
+<div>
+<div class="h-56 overflow-hidden">
+<img alt="Matara Lagoon Crab Curry" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A rich, aromatic Sri Lankan lagoon crab curry served in a traditional dark clay pot, garnished with fresh green curry leaves and accompanied by warm steamed rice. Warm ambient lighting, deep ocean navy and luxury gold table accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsZ9K1NwmQwcmEh0tFYc6dqsfFNldCHlGz7cC5wFMn8ywB9Yr5FHeukp3NQ-bRdQhfUTLeAUUE7R21a2ZDMdjypcmk9-7dD6j22ELUWSQqAKAHUQS7CZu8eGW8Sl5RcKNnb8AQ5R6qba33i8KQ2BelMyWTrYcGvcJoJbSjXUkJMwVlH0LX0mBpA9-2H6NTkdDFX6q-f-VmjfA1lqGbfUSlQCEi_gxixQLEmwjbJnwC"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Seafood • Sri Lankan</span>
+<span class="font-label-lg text-label-lg text-on-tertiary-container">LKR [Price]</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Matara Lagoon Crab Curry</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fresh whole lagoon crab simmered in roasted curry spices, tamarind, and creamy coconut milk.</p>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="menu-card bg-surface-container-lowest rounded-xl overflow-hidden ocean-shadow flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1" data-category="seafood">
+<div>
+<div class="h-56 overflow-hidden">
+<img alt="Pan-Seared Red Snapper" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Pan-seared red snapper fillet with crispy golden skin, resting on a bed of saffron-infused coconut reduction and charred seasonal vegetables on a pure white plate. Minimalist fine-dining coastal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5L2jNb1J_zfe8vFYAKx3-VwkkinMiro67tUz96QBW1eOg8faAtQGdfnRRIugSRNKtK0nYKWgvBHbU2ntkPkIqLk0iumGxOI6miaZ514m8oAtfcmTXC5kw3Cml_yg2bLkTtP35jU5pTtFFr6Hl_VU4zwVaKhkTwS-qHRcC4CTVX7BkdYYnCbQ8wtiPsnyp9ArKI0ppbk4PaDyjuj-h8SkW4UTZ5gTUt0EkRmAxSLBE"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Seafood</span>
+<span class="font-label-lg text-label-lg text-on-tertiary-container">LKR [Price]</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Pan-Seared Red Snapper</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Line-caught southern snapper fillet with lemongrass-coconut velouté and herb-roasted potatoes.</p>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="menu-card bg-surface-container-lowest rounded-xl overflow-hidden ocean-shadow flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1" data-category="srilankan">
+<div>
+<div class="h-56 overflow-hidden">
+<img alt="Southern Coastal Rice &amp; Curry" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="An authentic Sri Lankan Rice and Curry feast presented on a woven cane tray lined with a fresh banana leaf, featuring fragrant basmati rice, dhal curry, pol sambol, and crispy papadam. Bright, warm coastal daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeBHqEsGE7G-tgs5CbNloN983EFua8MI_GHxrgHJxcYmmecqWwWwRm4eWyTVN5HwPLfqX9kbL61osIzdCYxigVnUm4LDaBb0rbPUv1tHD0OgEHPqNVG2f47BfSsj-KnCDvx-Vf6PuS7B7-lFBCx0-Oc0NPDSHy9eTVIgyhYvhB5XnNptACZZe3vt96RbTXx1lq-HIF6Ay4Yy39DkHOG5zHfLn6RWsjmP8flDFOkFS-"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Sri Lankan</span>
+<span class="font-label-lg text-label-lg text-on-tertiary-container">LKR [Price]</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Southern Coastal Rice &amp; Curry</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Steamed fragrant rice served with five traditional accompaniments, pol sambol, and your choice of curry.</p>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="menu-card bg-surface-container-lowest rounded-xl overflow-hidden ocean-shadow flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1" data-category="vegetarian">
+<div>
+<div class="h-56 overflow-hidden">
+<img alt="Spiced Young Jackfruit &amp; Cashew" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Vibrant Sri Lankan spiced jackfruit and cashew curry in a warm sand ceramic bowl, topped with toasted cashews and fresh coriander, accompanied by flaky godamba roti. Clean, minimalist editorial food photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBThngHoZ0ef0-LAqBHpZdc1Ji6vxN4wBpYgqu3dgEqwARbtElbnYGtKLO0HJkD7LMiZzZGhD4JY7D-X4pYkkwRQpmS0WlUtcZGFuK89U68KY75TssACaG2Zva0-9lxxjcvjyujJwA16PL_qKxKTdZvPJXC2lI6clnsCoRXEAmsYx8jBax0AEHTHd63fmrmpDdaAbmpKqXz6zScE4i0vnGqB_Ov2PDV5NCO2fZBdgDP"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Vegetarian</span>
+<span class="font-label-lg text-label-lg text-on-tertiary-container">LKR [Price]</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Spiced Young Jackfruit &amp; Cashew</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tender polos slow-cooked in coconut milk, Ceylon cinnamon, and roasted local cashews.</p>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="menu-card bg-surface-container-lowest rounded-xl overflow-hidden ocean-shadow flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1" data-category="beverages">
+<div>
+<div class="h-56 overflow-hidden">
+<img alt="King Coconut &amp; Passionfruit Cooler" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A chilled, crystal-clear glass of fresh King Coconut and passionfruit cooler garnished with a sprig of mint and a lime wheel on a sunlit coastal wooden table. Refreshing tropical luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-2wXaVVrN_Ag1yqifR2-Ty9nWhvNyvLIcRIMf-mzE1ZhsmrhAH36iLehTgggQr-dYIdvRH3sJSIZemBwaVicalklPk-y2A-35V56lH5MhzO55kOSxCU2VSYxsyqpMOINTGup-iE2f_AxBQ8c8mY6bX7rUOOxO0SgphaHNiwIxNnhVG8Fgy90gNISx_ptgRTuzUNQ6_RsluBiORih5rhFyOIJyHpw1UzgFs-pPjGBP"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Beverages</span>
+<span class="font-label-lg text-label-lg text-on-tertiary-container">LKR [Price]</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">King Coconut &amp; Passionfruit Cooler</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chilled Matara king coconut water infused with fresh passionfruit pulp and garden mint.</p>
+</div>
+</div>
+</article>
+</div>
+<div class="text-center mt-12">
+<a class="inline-flex items-center gap-2 px-7 py-3.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary hover:-translate-y-0.5 transition-all duration-300" href="#reserve">
+          View Full Menu
+          <span class="material-symbols-outlined text-lg" data-icon="restaurant_menu">restaurant_menu</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 5. Why Choose Us -->
+<section class="py-20 md:py-24 bg-surface-container relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-3">The Southern Wave Promise</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Why Choose Us</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-surface-container-lowest p-8 rounded-xl ocean-shadow text-center hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 mx-auto mb-5 rounded-full bg-surface-container-low text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" data-icon="set_meal">set_meal</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Seafood Specialities</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Daily ocean-to-table catches prepared with authentic coastal spices.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl ocean-shadow text-center hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 mx-auto mb-5 rounded-full bg-surface-container-low text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Sri Lankan Hospitality</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Warm, attentive service rooted in southern island generosity.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl ocean-shadow text-center hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 mx-auto mb-5 rounded-full bg-surface-container-low text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" data-icon="deck">deck</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Relaxing Dining Experience</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Breezy, tranquil spaces designed for unhurried coastal evenings.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl ocean-shadow text-center hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 mx-auto mb-5 rounded-full bg-surface-container-low text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" data-icon="verified">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-2">Highly Rated by Guests</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">4.8★ across 203 Google Reviews from travelers and locals alike.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Restaurant Gallery -->
+<section class="py-20 md:py-28 bg-surface" id="gallery">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-3">Visual Journey</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Restaurant Gallery</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Click any photograph to view in full screen—from our coastal exterior and dining room to signature seafood platters.
+        </p>
+</div>
+<!-- Masonry-style Grid -->
+<div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+<div class="break-inside-avoid rounded-xl overflow-hidden ocean-shadow cursor-pointer group gallery-item">
+<img alt="Restaurant Exterior" class="w-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Exterior architectural view of Southern Wave Restaurant in Matara at dusk, featuring warm golden lighting, tropical palm trees, and natural timber accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXPxBQInQ46FQ_zXMIQKAIoUV4HXpho0Br91QxYt-S9CQJqpJ0qL0h2-nbKLYp7Tl5t4EfYxR1mVHG1QKES-gzmouD6mlFFao7yp0WEteUXGzpwo4jENhRRXA1nxkfQJp7JB40fwmN2xoaE85Qy25U8lb0xmf9XD4I2HHrMSHvzDNuuIGhhsz6b5ccON0pzLor_svDDon40WW4a1FI1Heho2j6ZAInWyVMitGtpgDt"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden ocean-shadow cursor-pointer group gallery-item">
+<img alt="Signature Seafood Platter" class="w-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A generous seafood platter with grilled lobster, calamari rings, tiger prawns, and lemon wedges arranged on a handcrafted wooden board." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAeqiJq0gJ5Tr1XeClCaQjghwvtpiwG7rVBT9wtePXawMYwqjuDX3eIUC8JqhXlxjwHKILakL8TvP4g045MWClNCACzVjkLTHvM5V218pdeR5mJ24Z7jbrZZevVYQKTE9CxVcpF7gpzMRqdcERhV4jk5ODUTBhlXI-99vgqvYA2dO1U64PFsvh7oQFOgORwriRD_AaTNIaX3Zj8a8KqN7UcTIop2CNgdKRVLFDxe7Z"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden ocean-shadow cursor-pointer group gallery-item">
+<img alt="Evening Dining Table" class="w-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cozy evening table setting inside Southern Wave Restaurant with glowing brass lanterns, white linen, and ocean-teal glassware." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJCaFRDDy9XV9oSRXaMmUR8pma_RONA4usJxYO8KzBU5oFZ7cz1nmIKHOIMDQB0rrfAwn7Ae8rFKwViISS2pa936IMgiPLGlxZ69MIkoSmf8dH_ZJW-YoX9xy0ehMtg14V8SkSAAL4H2kqFH2xg390dj6-meu_Xl8iJT2SYv4rlH8KyMo5vogpatLHcDRbTiDNThvXWyAJ9lHFafWR7mpgWBCb4QdSxsSCEPGAOTDR"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden ocean-shadow cursor-pointer group gallery-item">
+<img alt="Tropical Surroundings" class="w-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Lush tropical garden courtyard surrounding the open-air dining pavilion in Matara, bathed in soft morning sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgw4EanBHaGSmoJiHuQusNBkOtBgLgKCbCjz1UyHHGKaAtjb81O67XDEgQHIDQAVlOzs9M-xkxXfXiZ9DY2YfZzRTyEuvjVjctPbBOaiVX8641qmRwmf53JSPFuJfeJpff635CJ5n6rA6Th-WCg9u364HNTKfgjmp62M27gYpyIQCNArmr9GH1RZ6kHJXJLXdpggKeOFZUyERdi0Hy1P6GVzKGJ9Djliga4QF2WwAU"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden ocean-shadow cursor-pointer group gallery-item">
+<img alt="Food Presentation" class="w-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Chef carefully garnishing a freshly plated Sri Lankan seafood dish with microgreens and edible flowers in a clean, bright kitchen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHoySuukUGRRofFZEXXe7EN-g1Iqn0gTnzOCwGKkFHLqHSSJJs-aSiH9qoRLTZiZLIJYRh7xwVJXUCiid8C6-BEujwKVQIFOuO_vRSjrijAAS-khlyHAwBwkh0sgonEOPZT1uH2g2F61jXieQzUpzwUQJWJo_Iqj3K05OLa-4fAyKpfkrnrVtalO5ihgYkGUce1XZ0kiiXwzbynv8KoaBUWAjXh30YfxnMC2NBdWNX"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden ocean-shadow cursor-pointer group gallery-item">
+<img alt="Dining Room Interior" class="w-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Spacious coastal dining room interior with high timber ceilings, woven pendant lamps, and warm sand stone walls." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBNPrdWXzXcqQqaxHs_IUtTiqjPd8gDFq7r3FwN3sszYVZHJFW-Vfq8y1yJ0bBsLNviC3Rm400XGkUA5BrKBVGUlHLuISmHm3V__AmKA7Z3y3ZA1ljoM-U2apX-7u4Nb_1-9_1xwHEaq_ZQShryKmr90wFoV8lKiMj0vNUncBgge8PZaHU9mw_Tk7-PXhGckCC0tYGP6Mk6xZ1kooiHTvHnqJI4i8I9i6yiIz0YEQm"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Lightbox Modal -->
+<div aria-modal="true" class="fixed inset-0 z-50 hidden bg-primary/95 backdrop-blur-sm flex items-center justify-center p-4" id="lightbox" role="dialog">
+<button aria-label="Close Gallery" class="absolute top-6 right-6 text-on-primary hover:text-tertiary-fixed-dim p-2" id="lightbox-close" type="button">
+<span class="material-symbols-outlined text-3xl" data-icon="close">close</span>
+</button>
+<img alt="Enlarged gallery view" class="max-h-[901px] max-w-[92vw] rounded-xl object-contain shadow-2xl" id="lightbox-img" src=""/>
+</div>
+<!-- 7. Customer Reviews ("Loved by Our Guests") -->
+<section class="py-20 md:py-28 bg-surface-container-low" id="reviews">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-8 mb-14">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-3">Guest Experiences</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Loved by Our Guests</h2>
+</div>
+<!-- Rating Summary Card -->
+<div class="bg-surface-container-lowest px-8 py-5 rounded-xl ocean-shadow flex items-center gap-6">
+<div>
+<div class="font-display-lg text-display-lg text-primary-container leading-none">4.8<span class="font-headline-sm text-headline-sm text-on-surface-variant">/5</span></div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">203 Google Reviews</p>
+</div>
+<div class="flex text-tertiary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<!-- Review Carousel Cards (Clearly Marked Placeholders) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+<div class="bg-surface-container-lowest p-8 rounded-xl ocean-shadow flex flex-col justify-between">
+<div>
+<div class="flex text-tertiary-fixed-dim mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6">
+              "[Verified Google Review Placeholder — Insert authentic guest review highlighting fresh seafood, coastal ambience, and attentive service in Matara.]"
+            </p>
+</div>
+<div class="font-label-lg text-label-lg text-primary-container">[Guest Name Placeholder]</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl ocean-shadow flex flex-col justify-between">
+<div>
+<div class="flex text-tertiary-fixed-dim mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6">
+              "[Verified Google Review Placeholder — Insert authentic guest review highlighting Sri Lankan lagoon crab curry and warm hospitality.]"
+            </p>
+</div>
+<div class="font-label-lg text-label-lg text-primary-container">[Guest Name Placeholder]</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl ocean-shadow flex flex-col justify-between">
+<div>
+<div class="flex text-tertiary-fixed-dim mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6">
+              "[Verified Google Review Placeholder — Insert authentic guest review highlighting relaxing family dining experience at Southern Wave.]"
+            </p>
+</div>
+<div class="font-label-lg text-label-lg text-primary-container">[Guest Name Placeholder]</div>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-primary-container text-primary-container font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary transition-all duration-300" href="#reviews">
+          Read More Reviews
+        </a>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg hover:bg-primary-container transition-all duration-300" href="#reviews">
+          Write a Google Review
+        </a>
+</div>
+</div>
+</section>
+<!-- 8. Table Reservation Section ("Your Table Awaits") -->
+<section class="py-20 md:py-28 bg-primary-container text-on-primary" id="reserve">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Info -->
+<div class="lg:col-span-5">
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim uppercase tracking-widest block mb-3">Reservations</span>
+<h2 class="font-headline-lg text-headline-lg text-on-primary mb-6">Your Table Awaits</h2>
+<p class="font-body-lg text-body-lg text-on-primary/80 mb-8">
+            Join us for lunch or dinner in Matara. Submit your reservation request below, and our host team will confirm your table promptly.
+          </p>
+<div class="bg-primary/50 p-6 rounded-xl border border-tertiary-fixed-dim/25 mb-8">
+<p class="font-body-sm text-body-sm text-tertiary-fixed">
+<strong>Please Note:</strong> Submitting this form sends a reservation request. Your booking is only finalized once confirmed by our team via phone or WhatsApp.
+            </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-tertiary-fixed-dim text-primary font-label-lg text-label-lg hover:bg-tertiary-fixed transition-all duration-300" href="tel:+94715145500">
+<span class="material-symbols-outlined text-lg" data-icon="call">call</span>
+              Call to Reserve (+94 71 514 5500)
+            </a>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-on-primary/40 text-on-primary font-label-lg text-label-lg hover:bg-on-primary/10 transition-all duration-300" href="https://wa.me/94715145500" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+              WhatsApp (Subject to Confirmation)
+            </a>
+</div>
+</div>
+<!-- Right Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest text-on-surface p-8 md:p-10 rounded-xl ocean-shadow">
+<form class="grid grid-cols-1 sm:grid-cols-2 gap-6" id="reservation-form">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Full Name</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20" placeholder="Your full name" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Phone Number</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20" placeholder="+94 71 XXX XXXX" required="" type="tel"/>
+</div>
+<div class="sm:col-span-2">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Email Address</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20" placeholder="you@example.com" required="" type="email"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Reservation Date</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20" required="" type="date"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Preferred Time</label>
+<select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20" required="">
+<option value="">Select time</option>
+<option>12:00 PM</option>
+<option>01:30 PM</option>
+<option>06:30 PM</option>
+<option>07:30 PM</option>
+<option>08:30 PM</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Number of Guests</label>
+<select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20" required="">
+<option>2 Guests</option>
+<option>4 Guests</option>
+<option>6 Guests</option>
+<option>8+ Guests</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Special Requests</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20" placeholder="Allergies, celebration, seating..." type="text"/>
+</div>
+<div class="sm:col-span-2 pt-2">
+<button class="w-full py-4 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-all duration-300 active:scale-95" type="submit">
+                Request Reservation
+              </button>
+<p class="hidden mt-3 text-center font-body-sm text-body-sm text-secondary font-medium" id="form-feedback">
+                Thank you! Your reservation request has been received. Our team will contact you shortly to confirm.
+              </p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. Opening Hours & Location -->
+<section class="py-20 md:py-28 bg-surface" id="contact">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Map Area -->
+<div class="lg:col-span-7 rounded-xl overflow-hidden ocean-shadow h-[420px] relative">
+<img alt="Map of Southern Wave Restaurant in Matara" class="w-full h-full object-cover" data-alt="A clean, minimalist coastal map illustration of Pubudu Mawatha in Matara, Sri Lanka, showing the southern coastline, nearby streets, and a luxury gold location pin for Southern Wave Restaurant." data-location="Pubudu Mawatha, Matara, Sri Lanka" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnhm1nKVbP3vu9D-KWVilGxORyEX-lF6ofDudfuLurj6dIYDagFU_BTgA8zXMrTuF7JdIp9U1KJyPxPXRmKkFOKmpf2wcICywZ7ho3hDWCU1pWfvqLefl0aq0rJ4uxr3V3FMLkTcaOfIlDZxSvwK7R1sl1gw9-su-GO2VMfAoaqRv6USXObR7nmJHMcOJCDmmtxPuPW70RI3T2E5H1xMPTmT1BwTMGkV8WEgRlB06h"/>
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md px-5 py-3 rounded-lg ocean-shadow">
+<p class="font-label-lg text-label-lg text-primary-container">Pubudu Mawatha, Matara</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Plus Code: WGQ6+Q8</p>
+</div>
+</div>
+<!-- Contact Details -->
+<div class="lg:col-span-5">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-3">Visit Us</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-6">Opening Hours &amp; Location</h2>
+<div class="space-y-6 mb-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="schedule">schedule</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Opening Hours</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Monday – Sunday: 12:00 PM – 10:00 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="location_on">location_on</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Address</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Pubudu Mawatha, Matara, Sri Lanka (WGQ6+Q8)</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="call">call</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Phone</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">+94 71 514 5500</p>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-4">
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-all duration-300" href="https://maps.google.com/?q=Pubudu+Mawatha+Matara+Sri+Lanka" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="directions">directions</span>
+              Get Directions
+            </a>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-primary-container text-primary-container font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary transition-all duration-300" href="tel:+94715145500">
+<span class="material-symbols-outlined text-lg" data-icon="call">call</span>
+              Call Now
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Dark Navy Footer with Luxury Gold Accents -->
+<footer class="bg-primary-container dark:bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-14 grid grid-cols-1 md:grid-cols-12 gap-10 border-b border-on-primary/10">
+<div class="md:col-span-5">
+<div class="font-headline-md text-headline-md text-on-primary dark:text-on-primary mb-3">Southern Wave Restaurant</div>
+<p class="font-body-sm text-body-sm text-on-primary/75 max-w-sm mb-6">
+          Luxury coastal Sri Lankan seafood dining in Matara. Celebrating the flavours of the Indian Ocean with warm island hospitality.
+        </p>
+<div class="flex items-center gap-4">
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim hover:text-tertiary-fixed transition-colors" href="#contact">Facebook</a>
+<span class="text-on-primary/30">•</span>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim hover:text-tertiary-fixed transition-colors" href="#contact">Instagram</a>
+<span class="text-on-primary/30">•</span>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim hover:text-tertiary-fixed transition-colors" href="#contact">Privacy Policy</a>
+</div>
+</div>
+<div class="md:col-span-3">
+<h4 class="font-label-lg text-label-lg text-tertiary-fixed-dim mb-4">Quick Links</h4>
+<ul class="space-y-2.5">
+<li><a class="font-body-sm text-body-sm text-tertiary-fixed-dim font-semibold" href="#home">Home</a></li>
+<li><a class="font-body-sm text-body-sm text-on-primary-container hover:text-tertiary-fixed-dim transition-colors" href="#about">About Us</a></li>
+<li><a class="font-body-sm text-body-sm text-on-primary-container hover:text-tertiary-fixed-dim transition-colors" href="#menu">Our Menu</a></li>
+<li><a class="font-body-sm text-body-sm text-on-primary-container hover:text-tertiary-fixed-dim transition-colors" href="#gallery">Gallery</a></li>
+<li><a class="font-body-sm text-body-sm text-on-primary-container hover:text-tertiary-fixed-dim transition-colors" href="#reviews">Reviews</a></li>
+<li><a class="font-body-sm text-body-sm text-on-primary-container hover:text-tertiary-fixed-dim transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div class="md:col-span-4">
+<h4 class="font-label-lg text-label-lg text-tertiary-fixed-dim mb-4">Opening Hours &amp; Contact</h4>
+<p class="font-body-sm text-body-sm text-on-primary/80 mb-2">Monday – Sunday: 12:00 PM – 10:00 PM</p>
+<p class="font-body-sm text-body-sm text-on-primary/80 mb-2">Pubudu Mawatha, Matara, Sri Lanka</p>
+<p class="font-body-sm text-body-sm text-tertiary-fixed-dim">+94 71 514 5500</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-sm text-body-sm text-on-primary/70">© 2025 Southern Wave Restaurant, Matara. All rights reserved.</p>
+<p class="font-label-sm text-label-sm text-tertiary-fixed-dim">Matara, Sri Lanka</p>
+</div>
+</footer>
+<!-- Floating Call, WhatsApp & Back-to-Top Buttons -->
+<div class="fixed bottom-6 right-6 z-40 flex flex-col gap-3">
+<a aria-label="Call Southern Wave Restaurant" class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-lg hover:bg-secondary transition-all duration-300 hover:scale-105" href="tel:+94715145500">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</a>
+<a aria-label="WhatsApp Southern Wave Restaurant" class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-lg hover:bg-primary-container transition-all duration-300 hover:scale-105" href="https://wa.me/94715145500" rel="noopener" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</a>
+<button aria-label="Back to Top" class="w-12 h-12 rounded-full bg-tertiary-fixed-dim text-primary flex items-center justify-center shadow-lg hover:bg-tertiary-fixed transition-all duration-300 hover:scale-105" id="back-to-top" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_upward">arrow_upward</span>
+</button>
+</div>
+<script>
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Menu category filtering
+    const tabs = document.querySelectorAll('.menu-tab');
+    const cards = document.querySelectorAll('.menu-card');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary');
+          t.classList.add('bg-surface-container-lowest', 'text-on-surface');
+        });
+        tab.classList.add('bg-primary-container', 'text-on-primary');
+        tab.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+
+        const filter = tab.dataset.filter;
+        cards.forEach(card => {
+          const cats = card.dataset.category || '';
+          if (filter === 'all' || cats.includes(filter)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Gallery Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.getElementById('lightbox-close');
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.remove('hidden');
+      });
+    });
+    lightboxClose?.addEventListener('click', () => lightbox.classList.add('hidden'));
+    lightbox?.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.add('hidden');
+    });
+
+    // Reservation form feedback
+    const form = document.getElementById('reservation-form');
+    const feedback = document.getElementById('form-feedback');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      feedback.classList.remove('hidden');
+      form.reset();
+    });
+
+    // Back to top
+    document.getElementById('back-to-top')?.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body></html>

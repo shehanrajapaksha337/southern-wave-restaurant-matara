@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-secondary-container: #95f1ff;
+  --color-surface-container-high: #ede7de;
+  --color-on-tertiary-container: #ab894e;
+  --color-background: #fff9ef;
+  --color-inverse-surface: #32302a;
+  --color-secondary-fixed-dim: #79d4e2;
+  --color-on-tertiary-fixed-variant: #5c420d;
+  --color-on-secondary-fixed-variant: #004f57;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #72787c;
+  --color-on-primary: #ffffff;
+  --color-secondary: #006874;
+  --color-primary-fixed-dim: #accbde;
+  --color-on-secondary-container: #006f7b;
+  --color-on-surface-variant: #42474b;
+  --color-error: #ba1a1a;
+  --color-secondary-fixed: #95f1ff;
+  --color-outline-variant: #c2c7cc;
+  --color-surface-container-low: #f9f3ea;
+  --color-on-background: #1d1b16;
+  --color-surface: #fff9ef;
+  --color-on-tertiary-fixed: #271900;
+  --color-on-error-container: #93000a;
+  --color-surface-container: #f3ede4;
+  --color-surface-dim: #dfd9d1;
+  --color-inverse-on-surface: #f6f0e7;
+  --color-tertiary-fixed: #ffdea9;
+  --color-primary-container: #082b3a;
+  --color-surface-variant: #e7e2d9;
+  --color-tertiary-fixed-dim: #e7c180;
+  --color-surface-bright: #fff9ef;
+  --color-tertiary: #1c1100;
+  --color-on-secondary-fixed: #001f24;
+  --color-on-error: #ffffff;
+  --color-on-primary-fixed: #001e2c;
+  --color-on-secondary: #ffffff;
+  --color-on-primary-container: #7493a5;
+  --color-primary: #001520;
+  --color-error-container: #ffdad6;
+  --color-surface-container-highest: #e7e2d9;
+  --color-on-surface: #1d1b16;
+  --color-tertiary-container: #372400;
+  --color-primary-fixed: #c7e7fb;
+  --color-on-primary-fixed-variant: #2c4a5a;
+  --color-inverse-primary: #accbde;
+  --color-on-tertiary: #ffffff;
+  --color-surface-tint: #446273;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer utilities {
+  .ocean-shadow {
+    box-shadow: 0 12px 32px -4px rgba(8, 43, 58, 0.08);
+  }
+}
+
+@keyframes waveFloat {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-16px);
+  }
+}
+
+.animate-wave {
+  animation: waveFloat 8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wave {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

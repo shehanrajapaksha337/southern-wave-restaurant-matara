@@ -1,0 +1,6 @@
+{
+  "name": "Southern Wave Restaurant",
+  "description": "Luxury coastal Sri Lankan seafood dining in Matara, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
